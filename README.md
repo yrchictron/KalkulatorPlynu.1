@@ -1,0 +1,1 @@
+# KalkulatorPlynu.1
